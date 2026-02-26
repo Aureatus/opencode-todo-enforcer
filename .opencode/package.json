@@ -1,0 +1,7 @@
+{
+  "name": "opencode-todo-enforcer-plugin-local-dev",
+  "private": true,
+  "dependencies": {
+    "@opencode-ai/plugin": "1.2.15"
+  }
+}
